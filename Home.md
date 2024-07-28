@@ -12,4 +12,4 @@ The main goal in creating it was to automate and save time on very rote tasks, s
 
 In addition, optional support was added for using **Item Macro** ([GitHub](https://foundryvtt.com/packages/itemacro)) in **Project FU** so that more automation could be added for abilities for especially ambitious GMs.
 
-**FU Roll Enhancements** mainly hooks into the **Project FU** system directly before or after making a roll and does not attempt to change the actual roll process, and there are no plans to add features such as automatically applying damage or active effects to targets based on the outcome of a roll.
+**FU Roll Enhancements** mainly hooks into the **Project FU** system directly before or after making a roll and does not attempt to change the actual roll process, and there are no plans to add features such as automatically applying damage or active effects to targets based on the outcome of a check.
