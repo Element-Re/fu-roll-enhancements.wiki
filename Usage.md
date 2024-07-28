@@ -21,6 +21,8 @@ Auto Targeting must be explicitly enabled and configured on a per-item basis. Fo
 
 **NOTE:** At the time of this writing, there is a known issue where some item types don't have an Attributes tab and thus do not show the Auto Target settings. This will be addressed in a later update, but it is still possible to configure Auto Targeting for such items at the time of rolling by pressing the "Show Auto Target Dialog" hotkey (see below).
 
+### Neutral and Secret Tokens
+
 Because Fabula Ultima conflicts are always between two clearly delineated sides, **Neutral** and **Secret** disposition tokens are never selected as valid targets, though they can Auto Target other tokens. They are useful to represent NPCs that are present in the scene on the sidelines but are not full participants in the conflict, or things like environmental hazards that cannot be targeted directly.
 
 * **Neutral** tokens treat **Friendly** tokens as allies and **Hostile** tokens as enemies.
