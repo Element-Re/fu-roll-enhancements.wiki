@@ -1,4 +1,4 @@
-Most of FU Roll Enhancements features come into play when using a character sheet item based on the item's configuration.
+Most of FU Roll Enhancements' features come into play when using a character sheet item based on the item's configuration.
 
 ### Auto Target
 Auto Targeting must be explicitly enabled and configured on a per-item basis. For most items, this can be done by editing the item itself and adjusting the Auto Target settings under the "Attributes" Tab.
