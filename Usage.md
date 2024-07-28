@@ -3,7 +3,7 @@ Most of FU Roll Enhancements' features come into play when using a character she
 ## Auto Target
 Auto Targeting must be explicitly enabled and configured on a per-item basis. For most items, this can be done by editing the item itself and adjusting the Auto Target settings under the "Attributes" Tab.
 
-The options are:
+### Options
 * **Enable?**: This must be checked to trigger Auto Targeting for this item.
 * **Repeat Targets?** For the case of items that can have more than one target, this enables Auto Targeting to possibly select the same valid target more than once. Normally, once a target is selected for a single roll, it is removed from the pool of valid targets. Most items will not need this, but it is useful in very specific cases.
 * **Target Type:** This controls what Auto Targeting considers a valid target. In all cases, targets are selected from tokens on the scene based on their disposition, and in most cases, tokens representing actors with the default 'KO' active effect are treated as untargetable.
