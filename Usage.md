@@ -28,4 +28,5 @@ Because Fabula Ultima conflicts are always between two clearly delineated sides,
 * **Neutral** tokens treat **Friendly** tokens as allies and **Hostile** tokens as enemies.
 * **Secret** tokens treat **Hostile** tokens as allies and **Friendly** tokens as enemies.
 
+## Auto Spend
 By default, the Auto Spend feature is able to parse the regular MP cost of spell items, even detecting if the spell cost is variable based on the number of targets.
