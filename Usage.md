@@ -17,7 +17,7 @@ The options are:
 
 ![image](https://github.com/user-attachments/assets/2249d2be-f8e9-412b-8d75-aae8ce6c04df)
 
-*In this example, the item is configured to automatically select at most one valid target from all enemies.*
+*In this example, the item is configured to automatically select at most one valid target from all enemies present in the scene.*
 
 **NOTE:** At the time of this writing, there is a known issue where some item types don't have an Attributes tab and thus do not show the Auto Target settings. This will be addressed in a later update, but it is still possible to configure Auto Targeting for such items at the time of rolling by pressing the "Show Auto Target Dialog" hotkey (see below).
 
