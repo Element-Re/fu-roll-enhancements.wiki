@@ -35,18 +35,18 @@ By default, the Auto Spend feature attempts to parse the MP cost of spell items,
 
 ### Options
 
-* Enabled?/Override Spell MP Cost?: 
+* **Enabled?/Override Spell MP Cost?:** Varies based on item type.
   * For non-spell items, this enables triggering Auto Spend when the item is rolled.
   * For spell items, this instead overrides the default Auto Spend behavior, using the input values instead of trying to parse the spell MP cost.
-* Cost: The amount of the resource type to spend.
+* **Cost:** The amount of the resource type to spend.
   * Setting to zero also disables Auto Spend behavior. Useful for disabling Auto Spend for spells.
-* Resource Type:
+* **Resource Type:**
   * Mind Points
   * Inventory Points
   * Hit Points
   * Zenit
   * Fabula Points/Ultima Points
-* Per Target?:
+* **Per Target?:**
   * If enabled, the final cost will instead be a multiple of the input Cost based on the number of targets. If no targets are set, no MP will be spent.
 
 ![image](https://github.com/user-attachments/assets/72465287-627e-4ed8-827d-bf6cb0788a5f)
