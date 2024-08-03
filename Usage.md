@@ -1,21 +1,48 @@
-Most of FU Roll Enhancements' features come into play when using a character sheet item, based on the item's configuration.
+Most of FU Roll Enhancements' features come into play when rolling a character sheet item, based on the item's configuration.
+
+## Workflow
+When an item is rolled, FU Roll Enhancements hooks into the roll process. The following diagram is a simplified representation of the entire workflow:
+ 
+```mermaid
+flowchart LR;
+subgraph fu_re [FU Roll Enhancements module]
+    direction TB
+    AT["`Auto Target identifies possible targets`"]
+    AS["`Auto Spend attempts to spend resources`"]
+    Finalize_Targets["`Targets selected by **Auto Target** are finalized`"]
+    AT-->AS
+    AS-->Finalize_Targets
+end
+subgraph item_macro_1 [Item Macro module]
+    Item_Macro_Pre["`Execute macro, passing the #quot;pre#quot; event`"]
+end
+subgraph project_fu [Project FU system]
+    direction TB
+    Roll["`Roll is passed off and handled by the system`"]
+end
+subgraph item_macro_2 [Item Macro module]
+    direction TB
+    Item_Macro_Post["`Execute macro, passing the #quot;post#quot; event`"]
+end
+fu_re --> item_macro_1 --> project_fu --> item_macro_2
+```
+Some steps may be skipped if they are disabled in the world or client settings, and some steps may cancel the workflow, such as when **Auto Spend** detects that the actor is unable to afford an item's resource cost.
 
 ## Auto Target
-Auto Targeting must be explicitly enabled and configured on a per-item basis. For most items, this can be done by editing the item itself and adjusting the Auto Target settings under the "Attributes" Tab.
+Auto Targeting must be enabled in the settings menu and configured on a per-item basis. For most items, this can be done by editing the item itself and adjusting the Auto Target settings under the "Attributes" Tab.
 
 ### Options
 * **Enable?**: This must be checked to trigger Auto Targeting for this item.
-* **Repeat Targets?** For items configured with Max Targets of 2 or more, this enables Auto Targeting to possibly select the same valid target more than once. Normally, once a target is selected for a single roll, it is removed from the pool of valid targets. Most items will not need this, but it is useful in very specific cases.
+* **Repeat Targets?** For items configured with Max Targets of 2 or more, this enables Auto Targeting to possibly select the same valid target more than once. Normally, once a target is selected for a single roll, it is removed from the pool of valid targets. Most items will not need this, but it is useful in very specific cases. Repeated targets will be reported in the Auto Target results with an indicator like (x2) or (x3), but it is up to you to decide how to act on this information.
 * **Target Type:** This controls what Auto Targeting considers a valid target. In all cases, targets are selected from tokens on the scene based on their disposition, and in most cases, tokens representing actors with the default 'KO' active effect are treated as untargetable.
-  * **Enemies:** Selects targets from tokens of the opposite disposition. In other words, **Hostile** tokens will target **Friendly** tokens and vice versa. Will also prioritize valid targets that have inflicted the rolling actor with a valid "Provoked" active effect (see below).
-  * **Enemies (Melee):** As **Enemies**, but tokens representing actors with the default 'Cover' and 'Flying' active effects are treated as untargetable.
+  * **Enemies:** Selects targets from tokens of the opposite disposition. In other words, **Hostile** tokens will target **Friendly** tokens and vice versa. Will also prioritize valid targets that have inflicted the rolling actor with a valid "**Provoked**" active effect (see below).
+  * **Enemies (Melee):** As **Enemies**, but tokens representing actors with the default **Cover** and **Flying** active effects are treated as untargetable, *unless* the rolling actor also has the **Flying** active effect, in which case only tokens with the default **Cover** effect are treated as untargetable.
   * **Enemies (Melee + Flying):** As **Enemies**, but tokens representing actors with the default 'Cover' active effect is treated as untargetable.
   * **Allies:** Selects targets from other tokens of the same disposition. In other words, **Hostile** tokens will target other **Hostile** tokens, and **Friendly** tokens will target other **Friendly** tokens.
   * **Self:** Targets only the token of the rolling actor itself, if present. This ignores the "Max Targets" setting (see below) and most other restrictions.
   * **Allies and Self:** As allies, but also considers the token of the rolling actor itself as a valid target, if present.
   * **All:** Selects targets from all **Hostile** and **Friendly** tokens.
-* **Max Targets:** Limits the number of targets selected.
-  * Leaving this blank or setting to zero means no limit, and all valid targets for the chosen Target Type will be targeted.
+* **Max Targets:** Limits the number of targets selected. Leaving this blank or setting to zero means no limit, and all valid tokens for the chosen Target Type will be selected for targeting. Otherwise, as many valid tokens as possible will be randomly selected for targeting based on the other Auto Target settings.
 
 ![image](https://github.com/user-attachments/assets/2249d2be-f8e9-412b-8d75-aae8ce6c04df)
 
