@@ -10,6 +10,6 @@ The main goal in creating this project was to automate and save time on very rot
 * Random targeting behavior for the GM when controlling NPCs in conflicts.
 * Spending resources for both the GM and players when using character sheet items like **skills**, **spells**, and **consumables**.
 
-In addition, optional support was added for using **Item Macro** ([GitHub](https://foundryvtt.com/packages/itemacro)) in **Project FU** so that more automation could be added for abilities for especially ambitious GMs.
+In addition, optional support was added for using **Item Macro** ([GitHub](https://foundryvtt.com/packages/itemacro)) in **Project FU** so that more automation could be added for sheet items for especially ambitious GMs.
 
 **FU Roll Enhancements** mainly hooks into the **Project FU** system directly before or after making a roll and does not attempt to change the actual roll process, and there are no plans to add features such as automatically applying damage or active effects to targets based on the outcome of a check.
