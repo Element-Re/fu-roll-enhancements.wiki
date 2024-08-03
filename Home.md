@@ -5,7 +5,7 @@
 For the sake of discussion, a "roll" in **Project FU** is what happens when you click on a character sheet item like a **skill**, **spell**, or **consumable** or invoke it from the macro hotbar. It doesn't necessarily mean that dice were actually rolled. In many cases it simply results in generating a chat message with the item's description.
 
 ## Goals
-The main goal in creating it was to automate and save time on very rote tasks, such as:
+The main goal in creating this project was to automate and save time on very rote tasks, such as:
 
 * Random targeting behavior for the GM when controlling NPCs in conflicts.
 * Spending resources for both the GM and players when using character sheet items like **skills**, **spells**, and **consumables**.
