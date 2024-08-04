@@ -110,8 +110,8 @@ Pressing multiple keys shows each dialog one after the other. The keys do not ne
 The following options apply both **Auto Spend** and **Auto Target** dialogs.
 * **Target/Spend**: Adjust the settings for the current roll only.
 * **Update and Target/Update and Spend:** Adjust the settings for the current roll *and* update the item to use the given settings for subsequent rolls.
-* **Skip:** Skips **Auto Target** or **Auto Spend** behavior for the current roll.
-* **Disable:** Disables  **Auto Target** or **Auto Spend** for the current roll and all subsequent rolls.
+* **Skip:** Ignore settings and skip **Auto Target** or **Auto Spend** behavior for the current roll.
+* **Disable:** Ignore settings and disable **Auto Target** or **Auto Spend** for the current roll and all subsequent rolls.
 * **Close:** Closing a dialog cancels the roll entirely.
 
 ![image](https://github.com/user-attachments/assets/b532ce3d-ec15-4149-adda-73c0bdfda425)
