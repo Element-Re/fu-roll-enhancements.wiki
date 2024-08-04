@@ -102,7 +102,7 @@ Both **Auto Target** and **Auto Spend** settings can be tweaked on the fly by pr
 * **Auto Spend** dialog: **[R]** key
 
 These can be configured in the **Configure Controls** menu accessible from the **Game Settings** tab in the right sidebar.
-Pressing multiple keys shows each dialog one after the other. The keys do not need to be held after starting the roll workflow.
+Pressing multiple keys shows each dialog one after the other. The keys do not need to be held after initiating the roll.
 
 ## Dialog Options
 The following options apply both **Auto Spend** and **Auto Target** dialogs.
