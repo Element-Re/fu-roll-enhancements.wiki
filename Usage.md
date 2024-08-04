@@ -35,11 +35,11 @@ Auto Targeting must be enabled in the settings menu and configured on a per-item
 * **Enable?**: This must be checked to trigger Auto Targeting for this item.
 * **Repeat Targets?** For items configured with Max Targets of 2 or more, this enables Auto Targeting to possibly select the same valid target more than once. Normally, once a target is selected for a single roll, it is removed from the pool of valid targets. Most items will not need this, but it is useful in very specific cases. Repeated targets will be reported in the Auto Target results with an indicator like (x2) or (x3), but it is up to you to decide how to act on this information.
 * **Target Type:** This controls what Auto Targeting considers a valid target. It can be set to one of the following options:
-  * **Enemies:** Selects targets from tokens of the opposite disposition. In other words, **Hostile** tokens will target **Friendly** tokens and vice versa. Will also prioritize valid targets that have inflicted the rolling actor with a valid "**Provoked**" active effect (see below).
+  * **Enemies:** Selects targets from tokens of the opposite disposition. In other words, **Hostile** tokens will target **Friendly** tokens and vice versa. Will also prioritize valid targets that have inflicted the rolling actor with a valid "**Provoked**" active effect ([see below](https://github.com/Element-Re/fu-roll-enhancements/wiki/Usage#provoke-and-force-targeting)).
   * **Enemies (Melee):** As **Enemies**, but tokens representing actors with the default **Cover** and **Flying** active effects are treated as untargetable, *unless* the rolling actor also has the **Flying** active effect, in which case only tokens with the default **Cover** effect are treated as untargetable.
   * **Enemies (Melee + Flying):** As **Enemies**, but tokens representing actors with the default 'Cover' active effect is treated as untargetable.
   * **Allies:** Selects targets from other tokens of the same disposition. In other words, **Hostile** tokens will target other **Hostile** tokens, and **Friendly** tokens will target other **Friendly** tokens.
-  * **Self:** Targets only the token of the rolling actor itself, if present. This ignores the "Max Targets" setting (see below) and most other restrictions.
+  * **Self:** Targets only the token of the rolling actor itself, if present. This ignores the "Max Targets" setting and most other restrictions.
   * **Allies and Self:** As allies, but also considers the token of the rolling actor itself as a valid target, if present.
   * **All:** Selects targets from all **Hostile** and **Friendly** tokens.
 * **Max Targets:** Limits the number of targets selected. Leaving this blank or setting to zero means no limit, and all valid tokens for the chosen Target Type will be selected for targeting. Otherwise, as many valid tokens as possible will be randomly selected for targeting based on the other Auto Target settings.
@@ -48,7 +48,7 @@ Auto Targeting must be enabled in the settings menu and configured on a per-item
 
 *In this example, the item is configured to randomly choose at most one valid target from all enemies present in the scene.*
 
-**NOTE:** At the time of this writing, there is a known issue where some item types don't have an Attributes tab and thus do not show the Auto Target settings when editing the item. This will be addressed in a later update, but it is still possible to configure Auto Targeting for such items at the time of rolling by pressing the "Show Auto Target Dialog" hotkey (see below).
+**NOTE:** At the time of this writing, there is a known issue where some item types don't have an Attributes tab and thus do not show the Auto Target settings when editing the item. This will be addressed in a later update, but it is still possible to configure Auto Targeting for such items at the time of rolling by pressing the "Show Auto Target Dialog" hotkey ([see below](https://github.com/Element-Re/fu-roll-enhancements/wiki/Usage#auto-target-dialog)).
 
 ## Provoke and Force Targeting
 
@@ -94,3 +94,23 @@ By default, the Auto Spend feature attempts to parse the MP cost of spell items,
 ![image](https://github.com/user-attachments/assets/72465287-627e-4ed8-827d-bf6cb0788a5f)
 
 *In this example, the item is configured to automatically spend **3 Inventory Points** whenever the item is rolled.*
+
+# Dialogs
+Both **Auto Target** and **Auto Spend** settings can be tweaked on the fly by pressing a hotkey while rolling. The default hotkeys are:
+
+* **Auto Target** dialog: **[T]** key
+* **Auto Spend** dialog: **[R]** key
+
+These can be configured in the **Configure Controls** menu accessible from the **Game Settings** tab in the right sidebar.
+Pressing multiple keys shows each dialog one after the other. (The keys do not need to be held after starting the roll workflow).
+
+## Dialog Options
+The following options apply both **Auto Spend** and **Auto Target** dialogs.
+* **Target/Spend**: Adjust the settings for the current roll only.
+* **Update and Target/Update and Spend:** Adjust the settings for the current roll *and* update the item to use the given settings for subsequent rolls.
+* **Skip:** Skips **Auto Target** or **Auto Spend** behavior for the current roll.
+* **Disable:** Disables  **Auto Target** or **Auto Spend** for the current roll and all subsequent rolls.
+* **Close:** Closing a dialog cancels the roll entirely.
+
+![image](https://github.com/user-attachments/assets/b532ce3d-ec15-4149-adda-73c0bdfda425)
+![image](https://github.com/user-attachments/assets/3dd2e015-5cd3-4f03-a658-d7ae45e6d14a)
