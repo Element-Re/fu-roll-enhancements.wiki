@@ -1,4 +1,3 @@
-# Overview
 **FU Roll Enhancements** improves the rolling experience in the **Project FU** system ([GitHub](https://github.com/League-of-Fabulous-Developers/FoundryVTT-Fabula-Ultima)) for **Foundry VTT**.
 
 ## Terminology
