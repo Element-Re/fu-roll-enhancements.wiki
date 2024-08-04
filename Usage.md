@@ -1,6 +1,6 @@
 Most of FU Roll Enhancements' features come into play when rolling a character sheet item, based on the item's configuration.
 
-## Workflow
+# Workflow
 When an item is rolled, FU Roll Enhancements hooks into the roll process. The following diagram is a simplified representation of the entire workflow:
  
 ```mermaid
@@ -28,10 +28,10 @@ fu_re --> item_macro_1 --> project_fu --> item_macro_2
 ```
 Some steps may be skipped if they are disabled in the world or client settings, and some steps may cancel the workflow, such as when **Auto Spend** detects that the actor is unable to afford an item's resource cost.
 
-## Auto Target
+# Auto Target
 Auto Targeting must be enabled in the settings menu and configured on a per-item basis. For most items, this can be done by editing the item itself and adjusting the Auto Target settings under the "Attributes" Tab.
 
-### Options
+## Options
 * **Enable?**: This must be checked to trigger Auto Targeting for this item.
 * **Repeat Targets?** For items configured with Max Targets of 2 or more, this enables Auto Targeting to possibly select the same valid target more than once. Normally, once a target is selected for a single roll, it is removed from the pool of valid targets. Most items will not need this, but it is useful in very specific cases. Repeated targets will be reported in the Auto Target results with an indicator like (x2) or (x3), but it is up to you to decide how to act on this information.
 * **Target Type:** This controls what Auto Targeting considers a valid target. In all cases, targets are selected from tokens on the scene based on their disposition, and in most cases, tokens representing actors with the default 'KO' active effect are treated as untargetable.
@@ -50,13 +50,13 @@ Auto Targeting must be enabled in the settings menu and configured on a per-item
 
 **NOTE:** At the time of this writing, there is a known issue where some item types don't have an Attributes tab and thus do not show the Auto Target settings when editing the item. This will be addressed in a later update, but it is still possible to configure Auto Targeting for such items at the time of rolling by pressing the "Show Auto Target Dialog" hotkey (see below).
 
-### Provoke and Force Targeting
+## Provoke and Force Targeting
 
-Auto Target is able to use the Active Effects system to support skills like **Provoke** that force an NPC attacker to include the provoker as a target. If you are on Project FU `v2.4.0` or later, you can achieve this by adding the inline effect tag `@EFFECT[provoked]` to the description of an item (or add it through the Project FU Text Commands menu under `Active Effect > Effect Type: Boon and Bane > Effect: Provoked`.
+Auto Target is able to use the Active Effects system to support skills like **Provoke** that force an NPC attacker to include the provoker as a target. If you are on Project FU `v2.4.0` or later, you can use this feature by adding the inline effect tag `@EFFECT[provoked]` to the description of an item (or add it through the Project FU Text Commands menu under `Active Effect > Effect Type: Boon and Bane > Effect: Provoked`.
 
 ![image](https://github.com/user-attachments/assets/be513f57-9920-43c8-8dd8-26cc95fc52bf)
 
-Once the effect is added to the **Provoke** item's description, you can then apply the effect to the provoked actor from the item with the provoked effect, so long as it is on an actor's sheet. If done correctly, the provoked target should have an Active Effect with a source/origin indicating the item on the provoking actor.
+Once the effect is added to the item's description, you can then apply the effect to the provoked actor from the item with the provoked effect, so long as it is on an actor's sheet. If done correctly, the provoked target should have an Active Effect with a source/origin indicating the item on the provoking actor.
 
 ![image](https://github.com/user-attachments/assets/3542b661-b582-4a21-9d89-92fab6da98c4)
 
@@ -66,17 +66,17 @@ Now when attacking, Auto Target should prioritize the provoker if possible when 
 
 ![image](https://github.com/user-attachments/assets/e88ea218-100b-45f8-8547-27f5725c3205)
 
-### Neutral and Secret Tokens
+## Neutral and Secret Tokens
 
 Because Fabula Ultima conflicts are always between two clearly delineated sides, only **Friendly** and **Hostile** disposition tokens are ever considered valid targets. **Neutral** and **Secret** disposition tokens are never chosen as valid targets, though they can Auto Target other tokens. They are useful to represent NPCs that are present in the scene on the sidelines but are not full participants in the conflict, or things like environmental hazards that cannot be targeted directly.
 
 * **Neutral** tokens treat **Friendly** tokens as allies and **Hostile** tokens as enemies.
 * **Secret** tokens treat **Hostile** tokens as allies and **Friendly** tokens as enemies.
 
-## Auto Spend
+# Auto Spend
 By default, the Auto Spend feature attempts to parse the MP cost of spell items, even detecting if the spell cost is variable based on the number of targets, though this behavior can be overridden for spells. 
 
-### Options
+## Options
 
 * **Enabled?/Override Spell MP Cost?:** Varies based on item type.
   * For non-spell items, this enables triggering Auto Spend when the item is rolled.
