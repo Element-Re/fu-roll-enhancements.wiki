@@ -29,12 +29,12 @@ fu_re --> item_macro_1 --> project_fu --> item_macro_2
 Some steps may be skipped if they are disabled in the world or client settings, and some steps may cancel the workflow, such as when **Auto Spend** detects that the actor is unable to afford an item's resource cost.
 
 # Auto Target
-Auto Targeting must be enabled in the settings menu and configured on a per-item basis. For most items, this can be done by editing the item itself and adjusting the Auto Target settings under the "Attributes" Tab.
+Auto Targeting must be enabled in the settings menu and configured on a per-item basis. For most items, this can be done by editing the item itself and adjusting the Auto Target settings under the "Attributes" Tab. In most cases, targets are selected from tokens on the scene based on their disposition, and tokens representing actors with the default 'KO' active effect are treated as untargetable and ignored.
 
-## Options
+## Settings
 * **Enable?**: This must be checked to trigger Auto Targeting for this item.
 * **Repeat Targets?** For items configured with Max Targets of 2 or more, this enables Auto Targeting to possibly select the same valid target more than once. Normally, once a target is selected for a single roll, it is removed from the pool of valid targets. Most items will not need this, but it is useful in very specific cases. Repeated targets will be reported in the Auto Target results with an indicator like (x2) or (x3), but it is up to you to decide how to act on this information.
-* **Target Type:** This controls what Auto Targeting considers a valid target. In all cases, targets are selected from tokens on the scene based on their disposition, and in most cases, tokens representing actors with the default 'KO' active effect are treated as untargetable.
+* **Target Type:** This controls what Auto Targeting considers a valid target. It can be set to one of the following options:
   * **Enemies:** Selects targets from tokens of the opposite disposition. In other words, **Hostile** tokens will target **Friendly** tokens and vice versa. Will also prioritize valid targets that have inflicted the rolling actor with a valid "**Provoked**" active effect (see below).
   * **Enemies (Melee):** As **Enemies**, but tokens representing actors with the default **Cover** and **Flying** active effects are treated as untargetable, *unless* the rolling actor also has the **Flying** active effect, in which case only tokens with the default **Cover** effect are treated as untargetable.
   * **Enemies (Melee + Flying):** As **Enemies**, but tokens representing actors with the default 'Cover' active effect is treated as untargetable.
@@ -76,8 +76,7 @@ Because Fabula Ultima conflicts are always between two clearly delineated sides,
 # Auto Spend
 By default, the Auto Spend feature attempts to parse the MP cost of spell items, even detecting if the spell cost is variable based on the number of targets, though this behavior can be overridden for spells. 
 
-## Options
-
+## Settings
 * **Enabled?/Override Spell MP Cost?:** Varies based on item type.
   * For non-spell items, this enables triggering Auto Spend when the item is rolled.
   * For spell items, this instead overrides the default Auto Spend behavior, using the input values instead of trying to parse the spell MP cost.
