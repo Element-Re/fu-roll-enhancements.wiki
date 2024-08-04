@@ -95,7 +95,7 @@ When Auto Spend is enabled, by default it attempts to parse the MP cost of spell
 
 *In this example, the item is configured to automatically spend **3 Inventory Points** whenever the item is rolled.*
 
-When **Auto Spend** detects that an actor does not have enough resources to pay for a cost, it cancels the roll and notifies the player or GM that initiated it. A cost can be ignored on a one-time basis with the **Auto Spend** dialog ([see below](https://github.com/Element-Re/fu-roll-enhancements/wiki/Usage#dialogs))
+When **Auto Spend** detects that an actor does not have enough resources to pay for a cost, it cancels the roll and notifies the player or GM that initiated it. A cost can be ignored on a one-time basis with the **Auto Spend** dialog ([see below](https://github.com/Element-Re/fu-roll-enhancements/wiki/Usage#dialogs)).
 
 # Dialogs
 Both **Auto Target** and **Auto Spend** settings can be tweaked on the fly by pressing a hotkey while rolling. The default hotkeys are:
