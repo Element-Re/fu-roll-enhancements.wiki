@@ -74,7 +74,7 @@ Because Fabula Ultima conflicts are always between two clearly delineated sides,
 * **Secret** tokens treat **Hostile** tokens as allies and **Friendly** tokens as enemies.
 
 # Auto Spend
-By default, the Auto Spend feature attempts to parse the MP cost of spell items, even detecting if the spell cost is variable based on the number of targets, though this behavior can be overridden for spells. 
+When Auto Spend is enabled, by default it attempts to parse the MP cost of spell items, even detecting if the spell cost is variable based on the number of targets, though this behavior can be overridden on an individual basis. 
 
 ## Settings
 * **Enabled?/Override Spell MP Cost?:** Varies based on item type.
@@ -94,6 +94,8 @@ By default, the Auto Spend feature attempts to parse the MP cost of spell items,
 ![image](https://github.com/user-attachments/assets/72465287-627e-4ed8-827d-bf6cb0788a5f)
 
 *In this example, the item is configured to automatically spend **3 Inventory Points** whenever the item is rolled.*
+
+When **Auto Spend** detects that an actor does not have enough resources to pay for a cost, it cancels the roll and notifies the player or GM that initiated it. A cost can be ignored on a one-time basis with the **Auto Spend** dialog ([see below](https://github.com/Element-Re/fu-roll-enhancements/wiki/Usage#dialogs))
 
 # Dialogs
 Both **Auto Target** and **Auto Spend** settings can be tweaked on the fly by pressing a hotkey while rolling. The default hotkeys are:
