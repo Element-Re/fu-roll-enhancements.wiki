@@ -50,6 +50,22 @@ Auto Targeting must be enabled in the settings menu and configured on a per-item
 
 **NOTE:** At the time of this writing, there is a known issue where some item types don't have an Attributes tab and thus do not show the Auto Target settings when editing the item. This will be addressed in a later update, but it is still possible to configure Auto Targeting for such items at the time of rolling by pressing the "Show Auto Target Dialog" hotkey (see below).
 
+### Provoke and Force Targeting
+
+Auto Target is able to use the Active Effects system to support skills like **Provoke** that force an NPC attacker to include the provoker as a target. If you are on Project FU `v2.4.0` or later, you can achieve this by adding the inline effect tag `@EFFECT[provoked]` to the description of an item (or add it through the Project FU Text Commands menu under `Active Effect > Effect Type: Boon and Bane > Effect: Provoked`.
+
+![image](https://github.com/user-attachments/assets/be513f57-9920-43c8-8dd8-26cc95fc52bf)
+
+Once the effect is added to the **Provoke** item's description, you can then apply the effect to the provoked actor from the item with the provoked effect, so long as it is on an actor's sheet. If done correctly, the provoked target should have an Active Effect with a source/origin indicating the item on the provoking actor.
+
+![image](https://github.com/user-attachments/assets/3542b661-b582-4a21-9d89-92fab6da98c4)
+
+![image](https://github.com/user-attachments/assets/58cbeec3-b49a-4e44-87b3-38e00c1f76f0)
+
+Now when attacking, Auto Target should prioritize the provoker if possible when selecting targets, indicating this by marking the target as (Provoked).
+
+![image](https://github.com/user-attachments/assets/e88ea218-100b-45f8-8547-27f5725c3205)
+
 ### Neutral and Secret Tokens
 
 Because Fabula Ultima conflicts are always between two clearly delineated sides, only **Friendly** and **Hostile** disposition tokens are ever considered valid targets. **Neutral** and **Secret** disposition tokens are never chosen as valid targets, though they can Auto Target other tokens. They are useful to represent NPCs that are present in the scene on the sidelines but are not full participants in the conflict, or things like environmental hazards that cannot be targeted directly.
@@ -77,4 +93,5 @@ By default, the Auto Spend feature attempts to parse the MP cost of spell items,
   * If enabled, the final cost will instead be a multiple of the input Cost based on the number of targets. If no targets are set, no MP will be spent.
 
 ![image](https://github.com/user-attachments/assets/72465287-627e-4ed8-827d-bf6cb0788a5f)
+
 *In this example, the item is configured to automatically spend **3 Inventory Points** whenever the item is rolled.*
