@@ -48,7 +48,7 @@ Auto Targeting must be enabled in the settings menu and configured on a per-item
 
 *In this example, the item is configured to randomly choose at most one valid target from all enemies present in the scene.*
 
-**NOTE:** At the time of this writing, there is a known issue where some item types don't have an Attributes tab and thus do not show the Auto Target settings when editing the item. This will be addressed in a later update, but it is still possible to configure Auto Targeting for such items at the time of rolling by pressing the "Show Auto Target Dialog" hotkey ([see below](https://github.com/Element-Re/fu-roll-enhancements/wiki/Usage#auto-target-dialog)).
+**NOTE:** At the time of this writing, there is a known issue where some item types don't have an Attributes tab and thus do not show the Auto Target settings when editing the item. This will be addressed in a later update, but it is still possible to configure Auto Targeting for such items at the time of rolling by pressing the "Show Auto Target Dialog" hotkey ([see below](https://github.com/Element-Re/fu-roll-enhancements/wiki/Usage/_edit#dialogs)).
 
 ## Provoke and Force Targeting
 
@@ -102,7 +102,7 @@ Both **Auto Target** and **Auto Spend** settings can be tweaked on the fly by pr
 * **Auto Spend** dialog: **[R]** key
 
 These can be configured in the **Configure Controls** menu accessible from the **Game Settings** tab in the right sidebar.
-Pressing multiple keys shows each dialog one after the other. (The keys do not need to be held after starting the roll workflow).
+Pressing multiple keys shows each dialog one after the other. The keys do not need to be held after starting the roll workflow.
 
 ## Dialog Options
 The following options apply both **Auto Spend** and **Auto Target** dialogs.
