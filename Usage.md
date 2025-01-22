@@ -56,7 +56,11 @@ Auto Target is able to use the Active Effects system to support skills like **Pr
 
 ![image](https://github.com/user-attachments/assets/be513f57-9920-43c8-8dd8-26cc95fc52bf)
 
-Once the effect is added to the item's description, you can then apply the effect to the provoked actor from the item with the provoked effect, so long as it is on an actor's sheet. If done correctly, the provoked target should have an Active Effect with a source/origin indicating the item on the provoking actor.
+If you are on Foundry v12 or greater, you can also create a custom effect and directly add the Provoked status condition, which should cause your effect to behave the same way as the stock Provoked effect that comes with Project FU.
+
+![image](https://github.com/user-attachments/assets/7b5ff5cf-4d19-4408-bee9-89a3616eb0c5)
+
+Once the inline effect is added to the item's description, you can then apply the effect to the provoked actor from the item with the provoked effect, so long as it is on an actor's sheet. If done correctly, the provoked target should have an Active Effect with a source/origin indicating the item on the provoking actor.
 
 ![image](https://github.com/user-attachments/assets/3542b661-b582-4a21-9d89-92fab6da98c4)
 
