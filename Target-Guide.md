@@ -43,7 +43,7 @@ At present, scene tokens that are hidden, have the **KO** or **Untargetable** ef
 ### About Repeat Targeting
 The Repeat Targets setting matches the same option in the Target Configuration for a given item, and is an experimental feature for edge case targeting scenarios. Most users won't need this, but if you want to try it out, here's a brief explanation of how it works.
 
-* When Repeat Targets is enabled, the Target Guide will generate additional target entries for each target in the target pool, such that each target has a number of entries equal to the current number of Max Targets.
+When Repeat Targets is enabled, the Target Guide will generate additional target entries for each target in the target pool, such that each target has a number of entries equal to the current number of Max Targets.
 
 If these additional targets are added after the Target Guide is first presented, then these additional targets are inserted at random points, and may appear before already-selected targets in the Pending Targets List. In such a case, the Pending Targets list will not be updated automatically and the user is expected to modify it as they see fit.
 
