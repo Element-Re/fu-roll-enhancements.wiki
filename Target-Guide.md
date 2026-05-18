@@ -17,3 +17,24 @@ Each target in the Target Pool is assigned one of four tier classifications that
 
 ### Excluded Targets
 At present, scene tokens that are hidden, have the KO or Untargetable effects, or do not have the Friendly or Hostile dispositions are completely excluded from the Auto Target workflow and will not be presented in the Target Guide.
+
+## Actions
+* Reset: Resets the Pending Targets list to its state when the Target Guide was first opened (i.e. containing Target Engine's original recommended targets).
+* Recommended: Ignore the Pending Targets list and proceed with the Target Engine's original recommended targets.
+* Finalize: Finalize and proceed with the current Pending Targets.
+* Skip: Skip the Auto Target workflow entirely and keep the user's targets already selected on the canvas.
+
+## Options
+* **Sort by Tier?:** Sort targets in the target pool such that higher priority tiers are at the top of the list, and so on.
+* **Repeat Targets:** Allow selecting the same target more than once (requires more than 1 Max Targets).
+* **Max Targets:** The maximum number of targets the Target Guide expects. This field is purely informational unless Repeat Targets is enabled.
+
+### About Repeat Targeting
+The Repeat Targets setting matches the same option in the Target Configuration for a given item, and is an experimental feature for edge case targeting scenarios. Most users won't need this, but if you want to try it out, here's a brief explanation of how it works.
+
+* When Repeat Targets is enabled, the Target Guide will generate additional target entries for each target in the target pool, such that each target has a number of entries equal to the current number of Max Targets.
+
+If these additional targets are added after the Target Guide is first presented, then these additional targets are inserted at random points, and may appear before already-selected targets in the Pending Targets List. In such a case, the Pending Targets list will not be updated automatically and the user is expected to modify it as they see fit.
+
+**Please note that repeat targeting is for display purposes only and has no mechanical effect as far as the system is concerned. If a target is selected multiple times, it's up to the user to determine what that means for a given roll and what action to take as a result.**
+
