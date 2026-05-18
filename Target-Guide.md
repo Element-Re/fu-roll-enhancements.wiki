@@ -2,27 +2,38 @@ New to version 3 is the **Target Guide**, an optional new step in the Auto Targe
 
 <img width="616" height="384" alt="image" src="https://github.com/user-attachments/assets/6cd0a412-899b-44a1-9d93-7477fcfd05d1" />
 
-## Pending Targets and the Target Pool 
-The main part of the Target Guide window is taken up by the list of pending targets and the target pool. When the Target Guide is first presented, the pending targets list will be pre-populated with the targets that the Auto Target engine would originally have picked.
+## Pending Targets and the Target Pool
+**Pending Targets**
 
-Clicking on a target in the target pool will add it to the pending targets list if it's not already there, and clicking on a target in the pending targets list will remove it from the list.
+<img width="200" height="197" alt="image" src="https://github.com/user-attachments/assets/585f7f7d-3c46-489a-9248-40cf0c2a3d7a" />
+
+**Target Pool**
+
+<img width="388" height="192" alt="image" src="https://github.com/user-attachments/assets/97c30b74-3357-4162-80b2-f30bc7cbbe06" />
+
+***
+The main part of the Target Guide window is taken up by the list of **Pending Targets** and the **Target Pool**. When the Target Guide is first presented, the Pending Targets list is pre-populated with the targets that the Auto Target engine would originally have picked.
+
+Clicking on a target in the Target Pool will add it to the Pending Targets list if it's not already there, and clicking on a target in the Pending Targets list will remove it from the list.
 
 ### Target Tiers
-Each target in the Target Pool is assigned one of four tier classifications that indicate how valid or prioritized that target is by the engine.
+<img width="361" height="32" alt="image" src="https://github.com/user-attachments/assets/e163cbd8-bd4b-494c-889c-09af8b4e2f59" />
+
+Each target in the Target Pool is assigned one of four color-coded tier classifications that indicate how valid or prioritized that target is by the engine.
 
 1. **Priority:** The target is recognized as one of the highest priority targets, for example due to the Provoke effect. The engine selects from Priority targets first when pre-populating the Pending Targets list.
-2. **Recommended:** The target would normally have been selected by the Auto Target engine (i.e. randomly) from among all the other valid targets.
+2. **Recommended:** The target was selected by the Auto Target engine (i.e. randomly) from among all the other valid targets and appeared in the initial list of Pending Targets.
 3. **Valid:** The target was not originally selected by the Auto Target engine, but is otherwise considered a valid target.
 4. **Invalid:** The target is considered invalid by the Auto Target engine, for example because the roll is for a **melee attack** and the target has **flying**, or because the target is not the right faction.
 
 ### Excluded Targets
-At present, scene tokens that are hidden, have the KO or Untargetable effects, or do not have the Friendly or Hostile dispositions are completely excluded from the Auto Target workflow and will not be presented in the Target Guide.
+At present, scene tokens that are hidden, have the **KO** or **Untargetable** effects, or do not have the **Friendly** or **Hostile** dispositions are completely excluded from the Auto Target workflow and will not be presented in the Target Guide.
 
 ## Actions
-* Reset: Resets the Pending Targets list to its state when the Target Guide was first opened (i.e. containing Target Engine's original recommended targets).
-* Recommended: Ignore the Pending Targets list and proceed with the Target Engine's original recommended targets.
-* Finalize: Finalize and proceed with the current Pending Targets.
-* Skip: Skip the Auto Target workflow entirely and keep the user's targets already selected on the canvas.
+* **Reset:** Resets the Pending Targets list to its state when the Target Guide was first opened (i.e. containing the Target Engine's original recommended targets).
+* **Recommended:** Ignore the Pending Targets list and proceed with the Target Engine's original recommended targets.
+* **Finalize:** Finalize and proceed with the current Pending Targets.
+* **Skip:** Skip the Auto Target workflow entirely and keep the user's targets already selected on the canvas.
 
 ## Options
 * **Sort by Tier?:** Sort targets in the target pool such that higher priority tiers are at the top of the list, and so on.
