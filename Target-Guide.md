@@ -21,7 +21,7 @@ Clicking on a target in the Target Pool will add it to the Pending Targets list 
 
 Each target in the Target Pool is assigned one of four color-coded tier classifications that indicate how valid or prioritized that target is by the engine.
 
-1. **Priority:** The target is recognized as one of the highest priority targets, for example due to the Provoke effect. The engine selects from Priority targets first when pre-populating the Pending Targets list.
+1. **Priority:** The target is recognized as one of the highest priority targets, for example due to the Provoke effect. The engine selects from Priority targets first when populating the initial Pending Targets list.
 2. **Recommended:** The target was selected by the Auto Target engine (i.e. randomly) from among all the other valid targets and appeared in the initial list of Pending Targets.
 3. **Valid:** The target was not originally selected by the Auto Target engine, but is otherwise considered a valid target.
 4. **Invalid:** The target is considered invalid by the Auto Target engine, for example because the roll is for a **melee attack** and the target has **flying**, or because the target is not the right faction.
@@ -46,6 +46,12 @@ The Repeat Targets setting matches the same option in the Target Configuration f
 When Repeat Targets is enabled, the Target Guide will generate additional target entries for each target in the target pool, such that each target has a number of entries equal to the current number of Max Targets.
 
 If these additional targets are added after the Target Guide is first presented, then these additional targets are inserted at random points, and may appear before already-selected targets in the Pending Targets List. In such a case, the Pending Targets list will not be updated automatically and the user is expected to modify it as they see fit.
+
+***
+
+<img width="627" height="670" alt="image" src="https://github.com/user-attachments/assets/636d9136-47b9-44a5-a2ed-4948cbc62f60" />
+
+***
 
 **Please note that repeat targeting is for display purposes only and has no mechanical effect as far as the system is concerned. If a target is selected multiple times, it's up to the user to determine what that means for a given roll and what action to take as a result.**
 
