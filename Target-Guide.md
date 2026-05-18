@@ -37,7 +37,7 @@ At present, scene tokens that are hidden, have the **KO** or **Untargetable** ef
 
 ## Options
 * **Sort by Tier?:** Sort targets in the target pool such that higher priority tiers are at the top of the list, and so on.
-* **Repeat Targets:** Allow selecting the same target more than once (requires more than 1 Max Targets).
+* **Repeat Targets?:** Allow selecting the same target more than once (requires more than 1 Max Targets).
 * **Max Targets:** The maximum number of targets the Target Guide expects. This field is purely informational unless Repeat Targets is enabled.
 
 ### About Repeat Targeting
