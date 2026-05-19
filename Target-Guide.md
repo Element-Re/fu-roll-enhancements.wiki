@@ -27,7 +27,7 @@ Each target in the Target Pool is assigned one of four color-coded tier classifi
 4. **Invalid:** The target is considered invalid by the Auto Target engine, for example because the roll is for a **melee attack** and the target has **flying**, or because the target is not the right faction.
 
 ### Selection Process
-The way the Auto Target engine selects initial targets is actually very simple.
+The way the Auto Target engine selects initial Pending Targets for the Target Guide is actually very simple.
 
 * First, it identifies targets that are valid according to the type of roll and the status of the target.
 * Then, among these valid targets, it looks for targets to mark as priority (for example, due to the Provoke effect).
