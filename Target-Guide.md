@@ -26,6 +26,8 @@ Each target in the Target Pool is assigned one of four color-coded tier classifi
 3. **Valid:** The target was not originally selected by the Auto Target engine, but is otherwise considered a valid target.
 4. **Invalid:** The target is considered invalid by the Auto Target engine, for example because the roll is for a **melee attack** and the target has **flying**, or because the target is not the right faction.
 
+Note that once the Auto Target engine is done populating the initial Pending Targets list, these classifications are for informational purposes only, and the user remains the ultimate authority on which targets will be selected.
+
 ### Target Selection Process
 The way the Auto Target engine selects initial Pending Targets for the Target Guide is actually very simple.
 
@@ -42,8 +44,8 @@ At present, scene tokens that are hidden, have the **KO** or **Untargetable** ef
 
 ## Actions
 * **Reset:** Resets the Pending Targets list to its state when the Target Guide was first opened (i.e. containing the Target Engine's original recommended targets).
-* **Recommended:** Ignore the Pending Targets list and proceed with the Target Engine's original recommended targets.
-* **Finalize:** Finalize and proceed with the current Pending Targets.
+* **Recommended:** Proceed with the Target Engine's original recommended targets, regardless of modifications.
+* **Finalize:** Finalize and proceed with the current list of Pending Targets.
 * **Skip:** Skip the Auto Target workflow entirely and keep the user's targets already selected on the canvas.
 
 ## Options
