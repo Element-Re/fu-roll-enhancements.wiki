@@ -26,6 +26,15 @@ Each target in the Target Pool is assigned one of four color-coded tier classifi
 3. **Valid:** The target was not originally selected by the Auto Target engine, but is otherwise considered a valid target.
 4. **Invalid:** The target is considered invalid by the Auto Target engine, for example because the roll is for a **melee attack** and the target has **flying**, or because the target is not the right faction.
 
+### Selection Process
+The way the Auto Target engine selects targets is actually very simple.
+
+* First, it randomly sorts the entire target pool.
+* Then it looks for Priority targets, preferring ones that are towards the start of the sorted target pool.
+* Then it looks for Valid targets, preferring ones that are towards the start of the sorted target pool. These targets are also classified as Recommended in the Target Pool
+
+The process above continues until a enough targets have been selected to satisfy to the initial maximum targets limit set by the Auto Target engine, which is based on the item; *or* until the Target Pool is exhausted of Valid targets.
+
 ### Excluded Targets
 At present, scene tokens that are hidden, have the **KO** or **Untargetable** effects, or do not have the **Friendly** or **Hostile** dispositions are completely excluded from the Auto Target workflow and will not be presented in the Target Guide.
 
@@ -49,7 +58,7 @@ If these additional targets are added after the Target Guide is first presented,
 
 ***
 
-<img width="627" height="670" alt="image" src="https://github.com/user-attachments/assets/636d9136-47b9-44a5-a2ed-4948cbc62f60" />
+<img width="610" height="670" alt="image" src="https://github.com/user-attachments/assets/9a82816d-3685-412d-ba9a-a6cd761b1635" />
 
 ***
 
