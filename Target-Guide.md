@@ -14,7 +14,10 @@ New to version 3 is the **Target Guide**, an optional new step in the Auto Targe
 ***
 The main part of the Target Guide window is taken up by the list of **Pending Targets** and the **Target Pool**. When the Target Guide is first presented, the Pending Targets list is pre-populated with the targets that the Auto Target engine would originally have picked.
 
-Clicking on a target in the Target Pool will add it to the Pending Targets list if it's not already there, and clicking on a target in the Pending Targets list will remove it from the list.
+Clicking on a target in the Target Pool will add it to the Pending Targets list if it's not already there, and clicking on a target in the Pending Targets list will remove it from the list. Additionally, target entries can be dragged and dropped onto each other, with the result being based on where the target was dragged from and dropped to:
+- **Pending Targets :arrow_right: Pending Targets:** Swaps the dragged target's position with the dropped targets position within the Pending Targets list.
+- **Target Pool :arrow_right: Pending Targets:** Inserts the dragged target into the Pending Targets list at the dropped position.
+- **Pending Targets :arrow_right: Target Pool:** Replaces the dragged target in the Pending Targets list with the dropped target.
 
 ### Target Tiers
 <img width="361" height="32" alt="image" src="https://github.com/user-attachments/assets/e163cbd8-bd4b-494c-889c-09af8b4e2f59" />
